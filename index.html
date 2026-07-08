@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Blindness Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎨 Color Blindness Simulator</h1>
+    <p class="subtitle">
+        Upload an image and see how it appears for different types of color vision deficiencies.
+    </p>
+
+    <div class="controls">
+
+        <input type="file" id="upload" accept="image/*">
+
+        <select id="mode">
+            <option value="normal">Original</option>
+            <option value="protanopia">Protanopia</option>
+            <option value="deuteranopia">Deuteranopia</option>
+            <option value="tritanopia">Tritanopia</option>
+            <option value="achromatopsia">Achromatopsia</option>
+        </select>
+
+        <button id="resetBtn">Reset</button>
+        <button id="downloadBtn">Download</button>
+
+    </div>
+
+    <div class="canvas-container">
+
+        <div class="box">
+            <h2>Original</h2>
+            <canvas id="originalCanvas"></canvas>
+        </div>
+
+        <div class="box">
+            <h2>Simulation</h2>
+            <canvas id="simCanvas"></canvas>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
